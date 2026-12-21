@@ -55,10 +55,23 @@
         <!-- CTA right -->
         <a href="https://app.kycker.net/Account/Login" class="hidden md:inline-block bg-yellow-400 hover:bg-yellow-500 text-black hover:shadow-md hover:shadow-yellow-400/50 transition-all duration-300 text-black font-semibold px-4 py-2 rounded-full text-sm font-medium transition z-10">Log In</a>
 
-        <button class="md:hidden"><i class="fas fa-bars"></i></button>
+        <button id="menuBtn" class="md:hidden text-white p-2" aria-label="Open menu"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-gray-950 border-t border-gray-800">
+      <div class="px-4 py-4 space-y-3">
+        <a href="about.html" class="block py-2 hover:text-cyan-400">About</a>
+        <a href="services.html" class="block py-2 hover:text-cyan-400">Services</a>
+        <a href="pricing.html" class="block py-2 hover:text-cyan-400">Pricing</a>
+        <a href="learning.html" class="block py-2 hover:text-cyan-400">Learning</a>
+        <a href="support.html" class="block py-2 hover:text-cyan-400">Support</a>
+        <a href="https://app.kycker.net/Account/Login" class="block mt-2 bg-yellow-400 text-black text-center py-2 rounded-full font-semibold">Log In</a>
       </div>
     </div>
   </header>
+
 
   <!-- Hero with auto-rotating images -->
   <section class="min-h-screen flex items-center pt-16 relative overflow-hidden" id="hero">
@@ -503,6 +516,14 @@
       </div>
     </div>
   </footer>
+
+
+  <script>
+    document.getElementById('menuBtn')?.addEventListener('click', function() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('hidden');
+    });
+  </script>
 
 </body>
 </html>
